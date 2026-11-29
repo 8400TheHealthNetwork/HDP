@@ -19,3 +19,4 @@ Description: "AllergyIntolerance profile for HDP"
 * code 1..1
 * category 0..*
 * recordedDate 1..1
+* asserter only Reference(ILHDPPatient or ILHDPPractitioner or ILHDPPractitionerRole or ILHDPRelatedPerson or ILHDPRelatedPersonContained or ILCorePractitioner or ILCorePractitionerRole or ILCoreRelatedPerson)  
