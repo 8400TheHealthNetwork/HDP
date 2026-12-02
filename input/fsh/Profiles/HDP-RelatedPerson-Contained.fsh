@@ -1,5 +1,5 @@
 Profile: ILHDPRelatedPersonContained
-Parent: RelatedPerson
+Parent: ILCoreRelatedPerson
 Id: il-hdp-related-person-contained
 Title: "ILHDP RelatedPerson Contained Profile"
 Description: "A minimal RelatedPerson profile for use as a contained resource in HDP. Only the relationship to the patient is represented."
@@ -14,10 +14,12 @@ Description: "A minimal RelatedPerson profile for use as a contained resource in
 // Elements inherited from RelatedPerson
 * identifier 0..0
 * active 0..0
+* extension[parentName] 0..0
+
 
 // Mandatory in the base RelatedPerson resource
 * patient 1..1 MS
-* patient only Reference(ILCorePatient)
+* patient only Reference(ILHDPPatient)
 
 // The relationship is the only clinical detail represented
 * relationship 1..1 MS
