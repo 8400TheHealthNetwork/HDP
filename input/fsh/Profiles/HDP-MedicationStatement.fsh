@@ -16,6 +16,7 @@ Description: "MedicationStatement profile for HDP"
 * extension[courseOfTherapyType] 1..1
 * subject 1..1
 * subject only Reference(ILHDPPatient)
+* dateAsserted 1..1
 * dosage 0..*
 * dosage obeys il-dosage-dose-required-when-no-substeps
 
