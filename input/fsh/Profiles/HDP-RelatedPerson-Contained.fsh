@@ -12,6 +12,11 @@ Description: "A minimal RelatedPerson profile for use as a contained resource in
 * . ^definition = "A minimal RelatedPerson resource used to represent the relationship of a non-identified person to the patient."
 
 // Elements inherited from RelatedPerson
+* identifier[il-id] 0..0
+* identifier[pna-id] 0..0
+* identifier[ppn] 0..0
+* identifier[enc-il-id] 0..0
+* identifier[enc-pna-id] 0..0
 * identifier 0..0
 * active 0..0
 * extension[parentName] 0..0
@@ -26,6 +31,9 @@ Description: "A minimal RelatedPerson profile for use as a contained resource in
 * relationship from $vs-patient-relationship-type (required)
 
 // All remaining RelatedPerson elements are prohibited
+* name[Hebrew] 0..0
+* name[English] 0..0
+* name[Arabic] 0..0
 * name 0..0
 * telecom 0..0
 * gender 0..0

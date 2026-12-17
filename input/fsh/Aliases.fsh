@@ -86,6 +86,8 @@ Alias: $v3-RoleCode                                  = http://terminology.hl7.or
 Alias: $v3-ActCode                                   = http://terminology.hl7.org/CodeSystem/v3-ActCode
 Alias: $hdp-mime-types =  urn:ietf:bcp:13
 Alias: $il-core-location-physical-type =            http://fhir.health.gov.il/cs/il-core-location-physical-type
+Alias: $identifier-type =                              http://fhir.health.gov.il/cs/il-core-identifier-type
+Alias: $therapy-type =                                 http://terminology.hl7.org/CodeSystem/medicationrequest-course-of-therapy
 
 
 Alias: $il-core-diagnosis-role       = http://fhir.health.gov.il/cs/il-core-diagnosis-role
